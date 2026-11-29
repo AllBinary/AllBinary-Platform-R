@@ -1,0 +1,50 @@
+#
+# AllBinary Open License Version 1
+# Copyright (c) 2011 AllBinary
+# 
+# By agreeing to this license you and any business entity you represent are
+# legally bound to the AllBinary Open License Version 1 legal agreement.
+# 
+# You may obtain the AllBinary Open License Version 1 legal agreement from
+# AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# 
+# Created By: Travis Berthelot
+#  
+# Generated Code Do Not Modify
+# package org.allbinary.logic.communication.log
+
+#NoPlatform
+LogFactory.jclass <- JR.newClass("LogFactory", function() JObject.jclass, function() list(),
+    list(), FALSE)
+LogFactory.jclinitDone <- FALSE
+LogFactory.jclinit <- function() {
+    if (!LogFactory.jclinitDone) {
+        LogFactory.jclinitDone <<- TRUE
+    }
+    invisible(NULL)
+}
+
+LogFactory.jfields <- function(this) {
+    invisible(NULL)
+}
+LogFactory.jinit_0 <- function(this) {
+    JObject.jinit_0(this)
+    LogFactory.jfields(this)
+    invisible(this)
+}
+LogFactory.jnew_0 <- function() { this <- JR.newObject(LogFactory.jclass); LogFactory.jinit_0(this); this }
+
+LogFactory.jm_getInstanceNoF_3 <- function(specialMessage, anyType, exception) {
+        JR.throw(RuntimeException.jnew_0())
+}
+
+LogFactory.jm_getInstance_4 <- function(specialMessage, anyType, functionName, exception) {
+        JR.throw(RuntimeException.jnew_0())
+}
+
+LogFactory.jm_getInstanceF_3 <- function(specialMessage, anyType, functionName) {
+        JR.throw(RuntimeException.jnew_0())
+}
+
+
+

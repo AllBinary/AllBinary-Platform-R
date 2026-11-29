@@ -1,0 +1,38 @@
+#
+# AllBinary Open License Version 1
+# Copyright (c) 2011 AllBinary
+# 
+# By agreeing to this license you and any business entity you represent are
+# legally bound to the AllBinary Open License Version 1 legal agreement.
+# 
+# You may obtain the AllBinary Open License Version 1 legal agreement from
+# AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# 
+# Created By: Travis Berthelot
+#  
+# Generated Code Do Not Modify
+# package org.allbinary.game.midlet
+
+LicenseLoadingType.jclass <- JR.newClass("LicenseLoadingType", function() JObject.jclass, function() list(),
+    list(), FALSE)
+LicenseLoadingType.jclinitDone <- FALSE
+LicenseLoadingType.jclinit <- function() {
+    if (!LicenseLoadingType.jclinitDone) {
+        LicenseLoadingType.jclinitDone <<- TRUE
+    }
+    invisible(NULL)
+}
+
+LicenseLoadingType.jfields <- function(this) {
+    invisible(NULL)
+}
+
+LicenseLoadingType.jinit_1 <- function(this, name) {
+    JObject.jinit_0(this)
+    LicenseLoadingType.jfields(this)
+    invisible(this)
+}
+LicenseLoadingType.jnew_1 <- function(jp1) { this <- JR.newObject(LicenseLoadingType.jclass); LicenseLoadingType.jinit_1(this, jp1); this }
+
+
+

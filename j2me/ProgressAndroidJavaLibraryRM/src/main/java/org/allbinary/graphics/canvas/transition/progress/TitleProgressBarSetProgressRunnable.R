@@ -1,0 +1,54 @@
+#
+# AllBinary Open License Version 1
+# Copyright (c) 2011 AllBinary
+# 
+# By agreeing to this license you and any business entity you represent are
+# legally bound to the AllBinary Open License Version 1 legal agreement.
+# 
+# You may obtain the AllBinary Open License Version 1 legal agreement from
+# AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# 
+# Created By: Travis Berthelot
+#  
+# Generated Code Do Not Modify
+# package org.allbinary.graphics.canvas.transition.progress
+
+TitleProgressBarSetProgressRunnable.jclass <- JR.newClass("TitleProgressBarSetProgressRunnable", function() ProgressRunnable.jclass, function() list(),
+    list(logUtil = NULL), FALSE)
+TitleProgressBarSetProgressRunnable.jclinitDone <- FALSE
+TitleProgressBarSetProgressRunnable.jclinit <- function() {
+    if (!TitleProgressBarSetProgressRunnable.jclinitDone) {
+        TitleProgressBarSetProgressRunnable.jclinitDone <<- TRUE
+    }
+    invisible(NULL)
+}
+
+TitleProgressBarSetProgressRunnable.jfields <- function(this) {
+    this$logUtil <- LogUtil.jm_getInstance_0()
+    invisible(NULL)
+}
+
+TitleProgressBarSetProgressRunnable.jinit_2 <- function(this, midletActivity, progressCanvas) {
+        ProgressRunnable.jinit_2(this, midletActivity, progressCanvas)
+        TitleProgressBarSetProgressRunnable.jfields(this)
+    invisible(this)
+}
+TitleProgressBarSetProgressRunnable.jnew_2 <- function(jp1, jp2) { this <- JR.newObject(TitleProgressBarSetProgressRunnable.jclass); TitleProgressBarSetProgressRunnable.jinit_2(this, jp1, jp2); this }
+
+TitleProgressBarSetProgressRunnable.jvm_run_0 <- function(this) {
+        jcaught1 <- tryCatch({
+            JR.send(this$midletActivity, "jm_onSetProgress_2", JR.d2i(JR.send(this$progressCanvas, "jm_getValue_0")), JR.send(this$progressCanvas, "jm_getText_0"))
+            NULL
+        }, error = function(jerror) JR.caught(jerror))
+        if (!is.null(jcaught1)) {
+            if (JR.instanceOf(jcaught1, Exception.jclass)) {
+                e <- jcaught1
+            commonStrings <- CommonStrings.jm_getInstance_0()
+            JR.send(this$logUtil, "jm_put_4", JR.get(commonStrings, "EXCEPTION"), this, JR.get(commonStrings, "RUN"), e)
+            } else JR.throw(jcaught1)
+        }
+}
+JR.defineMethod(TitleProgressBarSetProgressRunnable.jclass, "jm_run_0", TitleProgressBarSetProgressRunnable.jvm_run_0)
+
+
+

@@ -1,0 +1,95 @@
+#
+# AllBinary Open License Version 1
+# Copyright (c) 2011 AllBinary
+# 
+# By agreeing to this license you and any business entity you represent are
+# legally bound to the AllBinary Open License Version 1 legal agreement.
+# 
+# You may obtain the AllBinary Open License Version 1 legal agreement from
+# AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# 
+# Created By: Travis Berthelot
+#  
+# Generated Code Do Not Modify
+# package views.admin.user
+
+UsersView.jclass <- JR.newClass("UsersView", function() HttpContextView.jclass, function() list(DomNodeInterface.jclass),
+    list(logUtil = NULL, userVector = NULL), FALSE)
+UsersView.jclinitDone <- FALSE
+UsersView.jclinit <- function() {
+    if (!UsersView.jclinitDone) {
+        UsersView.jclinitDone <<- TRUE
+    }
+    invisible(NULL)
+}
+
+UsersView.jfields <- function(this) {
+    this$logUtil <- LogUtil.jm_getInstance_0()
+    invisible(NULL)
+    invisible(NULL)
+}
+
+UsersView.jinit_1 <- function(this, transformInfoInterface) {
+        HttpContextView.jinit_1(this, transformInfoInterface)
+        UsersView.jfields(this)
+    invisible(this)
+}
+UsersView.jnew_1 <- function(jp1) { this <- JR.newObject(UsersView.jclass); UsersView.jinit_1(this, jp1); this }
+
+UsersView.jvm_toXmlNode_1 <- function(this, document) {
+        jcaught1 <- tryCatch({
+            usersNode <- JR.send(document, "jm_createElement_1", UsersData.jstatic_NAME())
+            size <- JR.send(this$userVector, "jm_size_0")
+            {
+                index <- 0
+                while (index < size) {
+                userInterface <- JR.send(this$userVector, "jm_get_1", index)
+                if (!is.null(userInterface)) {
+                    node <- JR.send(UserDomNode.jnew_1(userInterface), "jm_toXmlNode_1", document)
+                    JR.send(usersNode, "jm_appendChild_1", node)
+                } else {
+                    JR.send(this$logUtil, "jm_putF_3", "UserHelper", this, "toXmlNode")
+                }
+                    index <- JR.i32(index + 1)
+                }
+            }
+            return(usersNode)
+            NULL
+        }, error = function(jerror) JR.caught(jerror))
+        if (!is.null(jcaught1)) {
+            if (JR.instanceOf(jcaught1, Exception.jclass)) {
+                e <- jcaught1
+            if (JR.send(LogConfigTypes.jstatic_LOGGING(), "jm_contains_1", JR.get(LogConfigTypeFactory.jm_getInstance_0(), "XSLLOGGINGERROR"))) {
+                JR.send(this$logUtil, "jm_put_4", JR.get(this$commonStrings, "FAILURE"), this, "toXmlNode", e)
+            }
+            return(NULL)
+            } else JR.throw(jcaught1)
+        }
+}
+JR.defineMethod(UsersView.jclass, "jm_toXmlNode_1", UsersView.jvm_toXmlNode_1)
+
+UsersView.jvm_addDomNodeInterfaces_0 <- function(this) {
+        JR.send(this, "jm_addDomNodeInterface_1", this)
+}
+JR.defineMethod(UsersView.jclass, "jm_addDomNodeInterfaces_0", UsersView.jvm_addDomNodeInterfaces_0)
+
+UsersView.jvm_view_0 <- function(this) {
+        jcaught1 <- tryCatch({
+            JR.send(this, "jm_addDomNodeInterfaces_0")
+            return(JR.sendSuper(UsersView.jclass, this, "jm_view_0"))
+            NULL
+        }, error = function(jerror) JR.caught(jerror))
+        if (!is.null(jcaught1)) {
+            if (JR.instanceOf(jcaught1, Exception.jclass)) {
+                e <- jcaught1
+            if (JR.send(LogConfigTypes.jstatic_LOGGING(), "jm_contains_1", JR.get(LogConfigTypeFactory.jm_getInstance_0(), "TAGHELPERERROR"))) {
+                JR.send(this$logUtil, "jm_put_4", JR.get(this$commonStrings, "EXCEPTION"), this, "view()", e)
+            }
+            JR.throw(e)
+            } else JR.throw(jcaught1)
+        }
+}
+JR.defineMethod(UsersView.jclass, "jm_view_0", UsersView.jvm_view_0)
+
+
+
