@@ -79,7 +79,7 @@ DrawStringUtil.jvm_drawCenterStrings_6 <- function(this, graphics, stringArray, 
                         currentLength <- JR.i32(size - offset)
                     }
                     if (JR.i32(offset + currentLength) != size) {
-                        while (currentLength > 0 && JR.send(JR.aget(stringArray, index), "jm_charAt_1", JR.i32(offset + currentLength)) != 32) {
+                        while (currentLength > 0 && !JR.same(JR.send(JR.aget(stringArray, index), "jm_charAt_1", JR.i32(offset + currentLength)), 32)) {
                             currentLength <- JR.i32(currentLength - 1)
                         }
                         if (currentLength <= 4) {

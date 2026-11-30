@@ -63,7 +63,7 @@ JR.defineMethod(BooleanUtil.jclass, "jm_getFromString_1", BooleanUtil.jvm_getFro
 BooleanUtil.jvm_isStringBoolean_1 <- function(this, booleanString) {
         booleanFactory <- BooleanFactory.jm_getInstance_0()
         booleanStringLowerCase <- JR.toLowerCase(booleanString)
-        if (JR.compareTo(booleanStringLowerCase, JR.get(booleanFactory, "TRUE_STRING")) == 0 || JR.compareTo(booleanStringLowerCase, JR.get(booleanFactory, "FALSE_STRING")) == 0) {
+        if (JR.same(JR.compareTo(booleanStringLowerCase, JR.get(booleanFactory, "TRUE_STRING")), 0) || JR.same(JR.compareTo(booleanStringLowerCase, JR.get(booleanFactory, "FALSE_STRING")), 0)) {
             return(TRUE)
         }
         return(FALSE)

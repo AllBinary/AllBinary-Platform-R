@@ -104,7 +104,7 @@ AbPath.jvm_getPathFromPath_1 <- function(this, aPath) {
             beginIndex <- JR.indexOf(tempPath, JR.get(this$commonSeps, "COLON"))
             if (beginIndex >= 0) {
                 beginIndex <- JR.i32(beginIndex + 1)
-                while (JR.charAt(tempPath, beginIndex) == JR.get(this$abPathData, "SEPARATORCHAR") || JR.charAt(tempPath, beginIndex) == JR.get(filePathData, "SEPARATORCHAR")) {
+                while (JR.same(JR.charAt(tempPath, beginIndex), JR.get(this$abPathData, "SEPARATORCHAR")) || JR.same(JR.charAt(tempPath, beginIndex), JR.get(filePathData, "SEPARATORCHAR"))) {
                     beginIndex <- JR.i32(beginIndex + 1)
                     this$numberOfSeps <- JR.i32(this$numberOfSeps + 1)
                     if (this$numberOfSeps > 2) {

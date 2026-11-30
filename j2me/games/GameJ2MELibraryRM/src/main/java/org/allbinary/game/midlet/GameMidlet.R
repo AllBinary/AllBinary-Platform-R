@@ -216,7 +216,7 @@ GameMidlet.jvm_commandAction_2 <- function(this, command, displayable) {
             allbinaryGameCanvasRunnableInterface <- this$allbinaryGameCanvasRunnableInterface
             gameCanvasRunnableInterface <- allbinaryGameCanvasRunnableInterface
             if (JR.same(command, JR.get(gameCommandsFactory, "SHOW_GAME_CANVAS"))) {
-                if (!JR.same(JR.send(JR.send(this, "jm_getDisplay_0"), "jm_getCurrent_0"), gameCanvasRunnableInterface) && !JR.same(JR.send(allbinaryGameCanvasRunnableInterface, "jm_getType_0"), JR.send(NullGameCanvasRunnable.jstatic_NULL_GAME_CANVAS_RUNNABLE(), "jm_getType_0"))) {
+                if (!JR.same(JR.send(JR.send(this, "jm_getDisplay_0"), "jm_getCurrent_0"), gameCanvasRunnableInterface) && JR.send(allbinaryGameCanvasRunnableInterface, "jm_getType_0") != JR.send(NullGameCanvasRunnable.jstatic_NULL_GAME_CANVAS_RUNNABLE(), "jm_getType_0")) {
                     JR.send(this, "jm_setDisplay_1", gameCanvasRunnableInterface)
                 }
                 JR.send(this, "jm_unPauseAppBackground_1", FALSE)

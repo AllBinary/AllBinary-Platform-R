@@ -48,7 +48,7 @@ AbIOSystem.jvm_getType_0 <- function(this) {
 JR.defineMethod(AbIOSystem.jclass, "jm_getType_0", AbIOSystem.jvm_getType_0)
 
 AbIOSystem.jvm_isType_1 <- function(this, type) {
-        if (JR.compareTo(this$type, type) == 0) {
+        if (JR.same(JR.compareTo(this$type, type), 0)) {
             return(TRUE)
         } else {
             return(FALSE)

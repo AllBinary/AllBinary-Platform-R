@@ -64,7 +64,7 @@ StringUtil.jvm_count_2 <- function(this, string, aChar) {
         {
             index <- 0
             while (index < size) {
-            if (JR.charAt(string, index) == aChar) {
+            if (JR.same(JR.charAt(string, index), aChar)) {
                 count <- JR.i32(count + 1)
             }
                 index <- JR.i32(index + 1)

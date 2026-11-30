@@ -124,7 +124,7 @@
 
         <module>../../../allbinary_src/licensing/ApplicationConfigurationJavaLibraryRM</module>
         <module>../../../allbinary_src/licensing/ApplicationConfigurationNoFSJavaLibraryRM</module>
-        <module>../../input/AllBinaryMagneticFieldSensorJavaLibraryRM</module>
+        <!--<module>../../input/AllBinaryMagneticFieldSensorJavaLibraryRM</module>-->
         <!--<module>../../android/VirtualKeyboardJavaLibraryRM</module>-->
 
     </modules>

@@ -51,7 +51,7 @@ ImageTypeUtil.jvm_isSupported_1 <- function(this, mediaFileType) {
             index <- JR.i32(JR.send(this$list, "jm_size_0") - 1)
             while (index >= 0) {
             name <- JR.send(this$list, "jm_get_1", index)
-            if (JR.compareTo(mediaFileType, name) == 0) {
+            if (JR.same(JR.compareTo(mediaFileType, name), 0)) {
                 return(TRUE)
             }
                 index <- JR.i32(index - 1)

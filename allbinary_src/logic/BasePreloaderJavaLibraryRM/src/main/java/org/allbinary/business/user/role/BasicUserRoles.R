@@ -49,7 +49,7 @@ BasicUserRoles.jvm_getRole_1 <- function(this, role) {
             index <- 0
             while (index < size) {
             userRole <- JR.send(roleVector, "jm_get_1", index)
-            if (JR.compareTo(role, JR.toString(userRole)) == 0) {
+            if (JR.same(JR.compareTo(role, JR.toString(userRole)), 0)) {
                 return(userRole)
             }
                 index <- JR.i32(index + 1)

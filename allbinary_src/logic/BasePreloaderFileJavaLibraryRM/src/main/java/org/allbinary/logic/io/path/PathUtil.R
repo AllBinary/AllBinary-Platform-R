@@ -86,7 +86,7 @@ PathUtil.jvm_isValid_1 <- function(this, path) {
 JR.defineMethod(PathUtil.jclass, "jm_isValid_1", PathUtil.jvm_isValid_1)
 
 PathUtil.jvm_isValidStart_1 <- function(this, path) {
-        if (JR.charAt(path, 0) == JR.get(this$abPathData, "SEPARATORCHAR") || JR.charAt(path, 0) == utf8ToInt(".")) {
+        if (JR.same(JR.charAt(path, 0), JR.get(this$abPathData, "SEPARATORCHAR")) || JR.same(JR.charAt(path, 0), utf8ToInt("."))) {
             return(TRUE)
         } else {
             return(FALSE)
@@ -99,7 +99,7 @@ PathUtil.jvm_isValidEnd_1 <- function(this, path) {
         if (JR.send(stringValidationUtil, "jm_isEmpty_1", path)) {
             return(FALSE)
         }
-        if (JR.charAt(path, JR.i32(JR.length(path) - 1)) == JR.get(this$abPathData, "SEPARATORCHAR")) {
+        if (JR.same(JR.charAt(path, JR.i32(JR.length(path) - 1)), JR.get(this$abPathData, "SEPARATORCHAR"))) {
             return(TRUE)
         } else {
             return(FALSE)

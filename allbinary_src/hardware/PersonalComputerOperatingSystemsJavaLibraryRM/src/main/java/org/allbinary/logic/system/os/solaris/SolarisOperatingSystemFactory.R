@@ -48,7 +48,7 @@ SolarisOperatingSystemFactory.jvm_getOperatingSystemInstance_0 <- function(this)
             operatingSystems <- OperatingSystems.jm_getInstance_0()
             osName <- JR.send(SystemProperties.jm_getInstance_0(), "jm_getName_0")
             operatingSystemInterface <- NULL
-            if (JR.compareTo(osName, JR.get(operatingSystems, "SOLARIS")) == 0) {
+            if (JR.same(JR.compareTo(osName, JR.get(operatingSystems, "SOLARIS")), 0)) {
                 operatingSystemInterface <- SolarisOS.jnew_0()
             } else {
                 if (JR.send(operatingSystems, "jm_isUnknownSpecificOSAllowed_0")) {

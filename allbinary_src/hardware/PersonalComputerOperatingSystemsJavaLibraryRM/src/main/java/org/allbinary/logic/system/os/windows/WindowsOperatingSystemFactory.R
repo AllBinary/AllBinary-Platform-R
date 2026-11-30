@@ -48,17 +48,17 @@ WindowsOperatingSystemFactory.jvm_getOperatingSystemInstance_0 <- function(this)
             operatingSystems <- OperatingSystems.jm_getInstance_0()
             osName <- JR.send(SystemProperties.jm_getInstance_0(), "jm_getName_0")
             operatingSystemInterface <- NULL
-            if (JR.compareTo(osName, JR.get(operatingSystems, "WINDOWS_NT")) == 0) {
+            if (JR.same(JR.compareTo(osName, JR.get(operatingSystems, "WINDOWS_NT")), 0)) {
                 operatingSystemInterface <- WindowsOS.jnew_0()
-            } else if (JR.compareTo(osName, JR.get(operatingSystems, "WINDOWS_10")) == 0) {
+            } else if (JR.same(JR.compareTo(osName, JR.get(operatingSystems, "WINDOWS_10")), 0)) {
                 operatingSystemInterface <- WindowsOS.jnew_0()
-            } else if (JR.compareTo(osName, JR.get(operatingSystems, "WINDOWS_11")) == 0) {
+            } else if (JR.same(JR.compareTo(osName, JR.get(operatingSystems, "WINDOWS_11")), 0)) {
                 operatingSystemInterface <- WindowsOS.jnew_0()
-            } else if (JR.compareTo(osName, JR.get(operatingSystems, "WINDOWS2000")) == 0) {
+            } else if (JR.same(JR.compareTo(osName, JR.get(operatingSystems, "WINDOWS2000")), 0)) {
                 operatingSystemInterface <- WindowsOS.jnew_0()
-            } else if (JR.compareTo(osName, JR.get(operatingSystems, "WINDOWS_XP")) == 0) {
+            } else if (JR.same(JR.compareTo(osName, JR.get(operatingSystems, "WINDOWS_XP")), 0)) {
                 operatingSystemInterface <- WindowsOS.jnew_0()
-            } else if (JR.compareTo(osName, JR.get(operatingSystems, "WINDOWS_VISTA")) == 0) {
+            } else if (JR.same(JR.compareTo(osName, JR.get(operatingSystems, "WINDOWS_VISTA")), 0)) {
                 operatingSystemInterface <- WindowsOS.jnew_0()
             } else {
                 if (JR.send(operatingSystems, "jm_isUnknownSpecificOSAllowed_0")) {
